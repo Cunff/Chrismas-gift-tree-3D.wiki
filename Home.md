@@ -52,7 +52,7 @@ những người bạn yêu quý.
 
 Phát triển gốc: cyberdaddyleo
 
-Việt hóa và nâng cấp: Cunff
+Việt hóa và nâng cấp: Trần Đình Quốc Hùng
 
 ## 🎅 Lời chúc
 
